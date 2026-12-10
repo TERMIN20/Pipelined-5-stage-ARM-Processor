@@ -32,7 +32,7 @@ IF -> IF/ID -> ID -> ID/EX -> EX -> EX/MEM -> MEM -> MEM/WB -> WB
 | `LDUR` | Load from memory |
 | `STUR` | Store to memory |
 
-The instruction encodings and delay slots follow the course-specific ARM/LEGv8 ISA subset.
+The instruction encodings and delay slots follow the course-specific (EE469) ARM/LEGv8 ISA subset.
 
 ## Simulation and Testing
 
